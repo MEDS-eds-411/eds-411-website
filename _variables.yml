@@ -58,7 +58,7 @@ capstone-blogpost-feedback-deadline : Wednesday 6/9
 # WINTER
 
 # Syllabus
-winter-syllabus : https://docs.google.com/document/d/1LLTRDEoQZcwMq2pO05AhvCiyG0uigxl2If1VM5lJrCw/edit?usp=sharing
+winter-syllabus : https://meds-eds-411.github.io/eds-411-website/411a_winter/411a_syllabus.html
 
 # Class dates
 winter-w1-class-date : 'Monday 1/4'
@@ -71,6 +71,12 @@ winter-w7-class-date : 'Tuesday 2/16'
 winter-w8-class-date : 'Monday 2/22'
 winter-w9-class-date : 'Monday 3/1'
 winter-w10-class-date : 'Monday 3/8'
+
+# Class time, location and holidays (used in the syllabus)
+winter-class-time : '12:30 - 3:30 PM'
+winter-class-location : 'BH 3022A'
+winter-mlk-holiday : 'Monday 1/18'
+winter-presidents-day-holiday : 'Monday 2/15'
 
 # Other dates
 mesm-reviews-date : Friday 1/29 

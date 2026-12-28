@@ -15,8 +15,7 @@ In this website you will find the materials covered during lectures for the Wint
 The goal of  MEDS Capstone Courses EDS 411A and EDS 411B is to facilitate student learning, work, and progress on their MEDS Capstone project through lessons, activities, supervised and unsupervised project work, and peer review and feedback. 
 Additionally, these courses provides opportunities for professional and career development (e.g. presentation skills, writing and editing, client relations, team science, panel discussions, and conflict resolution). 
 
-## Teaching team 
-### Instructor
+## Instructor
 **[Carmen Galaz García](https://bren.ucsb.edu/people/carmen-galaz-garcia-0)** (she/her/hers)
 
 E-mail: c_galazgarcia@ucsb.edu

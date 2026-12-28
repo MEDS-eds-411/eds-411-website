@@ -34,3 +34,43 @@
 .row-white  { background-color: #ffffff; }
 .note-italic { font-style: italic; margin-top: 6px; }
 
+
+/* Syllabus page (411a_winter/411a_syllabus.qmd) */
+.center-text { text-align: center; }
+.syllabus-header p { margin-bottom: 0.6rem; }
+.hl-inclass    { background-color: #d9ead3; }
+.hl-draft      { background-color: #c9daf8; }
+.hl-reflection { background-color: #d5a6bd; }
+.hl-final      { background-color: #fff2cc; }
+.hl-timeliness { background-color: #b4a7d6; }
+.hl-communication { background-color: #e6b8af; }
+.syllabus-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.syllabus-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+.syllabus-table th, .syllabus-table td { border: 1px solid #555; padding: 0.4rem 0.6rem; vertical-align: top; }
+.syllabus-table thead th { background-color: #e9e9e9; text-align: center; }
+.syllabus-table ul { padding-left: 1.1rem; margin-bottom: 0.3rem; }
+.syllabus-table.grades-table td { text-align: center; }
+.syllabus-highlight { color: #e69138; font-weight: 700; font-style: italic; }
+/* Weekly activities table: wider date column, narrower assignments column */
+.syllabus-table.weekly-table { table-layout: fixed; min-width: 700px; }
+.syllabus-table.weekly-table th:nth-child(1) { width: 18%; }
+.syllabus-table.weekly-table th:nth-child(2) { width: 44%; }
+.syllabus-table.weekly-table th:nth-child(3) { width: 38%; }
+/* Grades table: colour-coded headers (override the default grey header) */
+.syllabus-table thead th.hl-inclass       { background-color: #d9ead3; }
+.syllabus-table thead th.hl-draft         { background-color: #c9daf8; }
+.syllabus-table thead th.hl-reflection    { background-color: #d5a6bd; }
+.syllabus-table thead th.hl-final         { background-color: #fff2cc; }
+.syllabus-table thead th.hl-timeliness    { background-color: #b4a7d6; }
+.syllabus-table thead th.hl-communication { background-color: #e6b8af; }
+/* Grades table: give long-text columns more room so rows are shorter */
+.syllabus-table.grades-table { font-size: 0.8rem; }
+.syllabus-table.grades-table th, .syllabus-table.grades-table td { padding: 0.3rem 0.5rem; }
+.syllabus-table.grades-table th:first-child { width: 5%; }
+.syllabus-table.grades-table th.hl-inclass { width: 10%; }
+.syllabus-table.grades-table th.hl-draft { width: 27%; }
+.syllabus-table.grades-table th.hl-reflection { width: 24%; }
+.syllabus-table.grades-table th.hl-final { width: 7%; }
+.syllabus-table.grades-table th.hl-timeliness { width: 8%; }
+.syllabus-table.grades-table th.hl-communication { width: 17%; }
+.syllabus-table.grades-table td { line-height: 1.3; }
