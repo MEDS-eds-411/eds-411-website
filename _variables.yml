@@ -29,26 +29,26 @@ meds-eoy-survey : https://ucsb.co1.qualtrics.com/jfe/form/SV_20s4WOZatUGvcay
 
 # Deadlines
 # Winter
-website-project-abstract-deadline : 'Friday 1/16'
-dip-draft-deadline : 'Friday 2/6'
-feedback-on-dip-draft-deadline : 'Friday 2/13'
-faculty-reviews-slides-deadline : 'Sunday 2/22'
-faculty-reviews-date : 'Monday 2/23'
-winter-deliverables-final-date : 'Friday 3/13'
+website-project-abstract-deadline : 'Friday 1/15'
+dip-draft-deadline : 'Friday 2/5'
+feedback-on-dip-draft-deadline : 'Friday 2/12'
+faculty-reviews-slides-deadline : 'Sunday 2/21'
+faculty-reviews-date : 'Monday 2/22'
+winter-deliverables-final-date : 'Friday 3/12'
 
 # Spring
-td-preliminary-draft-deadline : Friday 3/17
-td-preliminary-draft-revisions-deadline : Friday 3/24
-project-title-deadline : Friday 5/1
-td-final-draft-deadline : Monday 5/11
-repository-revision-deadline : Monday 5/11
-final-abstract-deadline : Friday 5/15
-data-archival-deadline : Friday 5/22
-editable-closed-caption-deadline : Sunday 5/24
-final-presentations-date : Friday 5/30
-td-review-and-signature-deadline : Monday 6/1
-final-academic-delierables-deadline : Friday 6/5
-capstone-blogpost-feedback-deadline : Wednesday 6/10
+td-preliminary-draft-deadline : Friday 4/16
+td-preliminary-draft-revisions-deadline : Friday 4/23
+project-title-deadline : Friday 4/30
+td-final-draft-deadline : Monday 5/10
+repository-revision-deadline : Monday 5/10
+final-abstract-deadline : Friday 5/14
+data-archival-deadline : Friday 5/21
+editable-closed-caption-deadline : Sunday 5/23
+final-presentations-date : Friday 5/28
+td-review-and-signature-deadline : Monday 5/31
+final-academic-delierables-deadline : Friday 6/4
+capstone-blogpost-feedback-deadline : Wednesday 6/9
 
 # 411 course website
 411-course-website : https://meds-eds-411.github.io/eds-411-website/
@@ -61,19 +61,19 @@ capstone-blogpost-feedback-deadline : Wednesday 6/10
 winter-syllabus : https://docs.google.com/document/d/1LLTRDEoQZcwMq2pO05AhvCiyG0uigxl2If1VM5lJrCw/edit?usp=sharing
 
 # Class dates
-winter-w1-class-date : 'Monday 1/5'
+winter-w1-class-date : 'Monday 1/4'
 winter-w2-class-date : 'Monday 1/11'
-winter-w3-class-date : 'Tuesday 1/20'
-winter-w4-class-date : 'Monday 1/26'
-winter-w5-class-date : 'Monday 2/2'
-winter-w6-class-date : 'Monday 2/9'
-winter-w7-class-date : 'Tuesday 2/17'
-winter-w8-class-date : 'Monday 2/23'
-winter-w9-class-date : 'Monday 3/2'
-winter-w10-class-date : 'Monday 3/9'
+winter-w3-class-date : 'Tuesday 1/19'
+winter-w4-class-date : 'Monday 1/25'
+winter-w5-class-date : 'Monday 2/1'
+winter-w6-class-date : 'Monday 2/8'
+winter-w7-class-date : 'Tuesday 2/16'
+winter-w8-class-date : 'Monday 2/22'
+winter-w9-class-date : 'Monday 3/1'
+winter-w10-class-date : 'Monday 3/8'
 
 # Other dates
-mesm-reviews-date : Friday 1/30 # Happens on week 4
+mesm-reviews-date : Friday 1/29 
 
 # Shared folders and documents
 team-reflections-411A : https://docs.google.com/presentation/d/1pDPTaZfFrNpNuie-bbsYjVVOuLurQXLepG9obdpElaY/edit?usp=sharing
@@ -147,22 +147,22 @@ winter-week10-website : https://meds-eds-411.github.io/eds-411-website/411a_wint
 
 # ---------------------------------------
 # ---------------------------------------
-# WINTER
+# SPRING
 
 # Syllabus
 spring-syllabus : https://docs.google.com/document/d/1gslDbJZ_xxNDOfGOmdkaUaYBxAUeK7v-L1Um-y0EtyY/edit?usp=sharing
 
 # Class dates
-spring-week1-class-date : 'Monday 3/30'
-spring-week2-class-date : 'Monday 4/6'
-spring-week3-class-date : 'Monday 4/13'
-spring-week4-class-date : 'Monday 4/20'
-spring-week5-class-date : 'Monday 4/27'
-spring-week6-class-date : 'Monday 5/4'
-spring-week7-class-date : 'Monday 5/11'
-spring-week8-class-date : 'Monday 5/18'
-spring-week9-class-date : 'Tuesday 5/26'
-spring-week10-class-date : 'Monday 6/1'
+spring-week1-class-date : 'Monday 3/29'
+spring-week2-class-date : 'Monday 4/5'
+spring-week3-class-date : 'Monday 4/12'
+spring-week4-class-date : 'Monday 4/19'
+spring-week5-class-date : 'Monday 4/26'
+spring-week6-class-date : 'Monday 5/3'
+spring-week7-class-date : 'Monday 5/10'
+spring-week8-class-date : 'Monday 5/17'
+spring-week9-class-date : 'Monday 5/24'
+spring-week10-class-date : 'Tuesday 6/1'
 
 
 # Shared folders and documents
