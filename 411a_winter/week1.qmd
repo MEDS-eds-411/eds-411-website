@@ -6,8 +6,6 @@ title: "Winter Week 1"
 
 📕 [Class slides]({{< var winter-week1-class-slides >}})
 
-📗 [TA Office Hours Logistics]({{< var ta-office-hours-logistics >}}) - Allie Caughman, EDS 411 TA & Bren Ph.D. Candidate
-
 📘 [Client Relations Presentation]({{< var client-relations-presentation >}})  - Miya Scheble, MEDS Career Development Program Manager
 
 📖 [Syllabus]({{< var winter-syllabus >}})

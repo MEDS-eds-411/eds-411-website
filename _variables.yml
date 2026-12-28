@@ -1,5 +1,8 @@
 # GENERAL
 
+# Course year (used across the site, e.g. 'Winter 2027')
+year : 2027
+
 # Program documents
 capstone-guidelines : https://bren.ucsb.edu/sites/default/files/Capstone%20Project%20Guidelines%20MEDS%202026.pdf
 email-and-agenda-templates-project-kickoff : https://docs.google.com/document/d/1Y9PcCfJrf8KJVcRqKVjkxQHzrDSoJx8VrmpnlpUc8Kk/edit?usp=sharing
@@ -116,7 +119,6 @@ winter-week10-class-slides : https://docs.google.com/presentation/d/1fDo4NNohvum
 
 # Workshops & Presentations
 client-relations-presentation : https://docs.google.com/presentation/d/12p1xqVYr9p0brCnrxiXHFBhsR-vz7BcacWa0HfIA9Xw/edit?usp=sharing
-ta-office-hours-logistics : https://docs.google.com/presentation/d/1gvdl4P9U4X0yNcKIEbC7MEX_3A3P54Zd2ExnySfnpqI/edit?usp=sharing
 computer-resources-presentation : https://docs.google.com/presentation/d/1dO3eNAM37yjKQTQIkV5zbGcYkfb9Yhph1A32mHA4ErY/edit?slide=id.ge6b7f452cd_0_6982#slide=id.ge6b7f452cd_0_6982
 faculty-reviews-strategies : https://docs.google.com/presentation/d/1zkMLaWKjU0ENZsVdoLgn1Js8xKFsd2kkUiGpuWBtspc/edit?usp=sharing
 ombuds-slides : https://docs.google.com/presentation/d/1zs2Opt4iWC7UnthN0sNbNdPBdPYDsZoE/edit?usp=sharing&ouid=111507336322611936333&rtpof=true&sd=true

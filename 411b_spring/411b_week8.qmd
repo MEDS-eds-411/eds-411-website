@@ -93,7 +93,7 @@ When you submit data to Dryad (recommended repository) the data archival process
 - Incorporate the feedback you received today and streamline your presentation
 - *Practice at least once with your faculty advisor*
 - Prepare for Q&A. Review the slides for the faculty review Q&A session: [Faculty Reviews Strategies - Dr. Alexandra Phillips, Asst. Teaching Professor]({{< var faculty-reviews-strategies >}})
-- Schedule extra practice presentations or feedback sessions with TA.
+- Schedule extra practice presentations or feedback sessions with your instructor.
 - You've got this! 
 
 </details>

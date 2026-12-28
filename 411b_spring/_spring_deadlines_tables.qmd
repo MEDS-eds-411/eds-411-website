@@ -12,6 +12,7 @@
      ============================================================= -->
 
 
+<script>const COURSE_YEAR = "{{< var year >}}";</script>
 <script src="spring-deadlines-data.js"></script>
 
 <script>

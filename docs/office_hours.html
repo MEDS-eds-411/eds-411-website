@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.33">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Student Hours – EDS 411</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -36,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c1fac2584b48ed01fb6e278e36375074.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -253,22 +256,6 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Where:</strong> Carmen’s office (Bren Hall 4024) or Zoom</p>
 <p>I’m here to help! <strong>Office hours are by appointment—just send me a message via email or Slack</strong>, and we’ll find a time that works for you or your team. Supporting each student and team with their capstone project is a top priority, so don’t hesitate to reach out. Looking forward to working with you!</p>
 <p><strong>Contact:</strong> e-mail (c_galazgarcia@ucsb.edu) or Slack</p>
-<p><br></p>
-</section>
-<section id="ta-student-hours" class="level2">
-<h2 class="anchored" data-anchor-id="ta-student-hours">📊 TA Student Hours</h2>
-<p><strong>When:</strong> Tuesday and Thursday, 2 pm - 5 pm</p>
-<p><strong>Where:</strong> Allie’s office (Bren Hall 3313) or Zoom</p>
-<p>Our class TA, Allie Caughman, is here to help!</p>
-<p><strong>Use <a href="https://tinyurl.com/EDS411A-OH">this calendar</a> to schedule a time that works for you.</strong></p>
-<ul>
-<li><strong>Before your appointment, please fill out <a href="https://forms.gle/vqDJFWtkpqR31Tf19">this form</a> to share your question or problem.</strong></li>
-<li>Each team can book up to 45 minutes per week using the link above.</li>
-<li>Appointments are available in 15-minute slots throughout the quarter.</li>
-<li>Appointments outside of these times may be requested.</li>
-<li>Drop by for quick questions—just double-check that Sandy isn’t already in a scheduled appointment.</li>
-</ul>
-<p><strong>Contact:</strong> e-mail (acaughman@bren.ucsb.edu) or Slack</p>
 
 
 </section>
@@ -326,13 +313,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

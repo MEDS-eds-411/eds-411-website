@@ -9,6 +9,7 @@
 
 ## ⏰️ Spring Capstone Deadlines
 
+<script>const COURSE_YEAR = "{{< var year >}}";</script>
 <script src="spring-deadlines-data.js"></script>
 
 <div id="table-spring-deadlines"></div>

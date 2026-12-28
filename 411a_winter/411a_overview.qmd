@@ -4,7 +4,7 @@
 
 Welcome to the course materials for EDS 411A - MEDS Capstone! This course is part of the [UCSB Masters in Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science) at the [Bren School of Environmental Science and Mananagement](https://bren.ucsb.edu). 
 
-In this website you will find the materials covered during lectures for the Winter 2024 term.
+In this website you will find the materials covered during lectures for the Winter {{< var year >}} term.
 
 ## About
 The goal of EDS 411A is to facilitate student learning, work, and progress on their MEDS Capstone project through lessons, activities, supervised and unsupervised project work, and peer review and feedback. Additionally, EDS 411A provides opportunities for professional and career development (e.g. presentation skills, writing and editing, client relations, team science, panel discussions, and conflict resolution). 

@@ -88,7 +88,7 @@ function buildTable(filter, targetId) {
   const tableHTML = `
     <table class="deadlines-table">
       <thead><tr>
-        <th>Spring Quarter 2026</th>
+        <th>Spring Quarter ${typeof COURSE_YEAR !== "undefined" ? COURSE_YEAR : ""}</th>
         <th>Due Date</th>
         <th></th>
       </tr></thead>
