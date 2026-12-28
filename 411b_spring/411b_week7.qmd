@@ -1,4 +1,7 @@
-# Week 7
+---
+title: "Spring Week 7"
+subtitle: "{{< var spring-week7-class-date >}}"
+---
 
 ## Materials
 

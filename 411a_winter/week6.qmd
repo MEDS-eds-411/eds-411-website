@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 6"
+subtitle: "{{< var winter-w6-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ## Materials
 
@@ -36,7 +39,7 @@ Your theam should work on their project in our usual clasroom outside of their "
 
 ## Upcoming capstone deadlines
 
-![](/411a_winter/images/411a_deadlines3.png)
+<div id="table-winter-week6-10"></div>
 
 
 ## To do by next week

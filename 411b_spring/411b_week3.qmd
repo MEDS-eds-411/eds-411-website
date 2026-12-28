@@ -1,5 +1,6 @@
 ---
 title: "Spring Week 3"
+subtitle: "{{< var spring-week3-class-date >}}"
 ---
 
 :::{.callout-caution appearance="minimal"}

@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 2"
+subtitle: "{{< var winter-w2-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ## Materials
 
@@ -35,7 +38,7 @@ title: "Winter Week 2"
 
 ## Upcoming capstone deadlines
 
-![](/411a_winter/images/411a_deadlines1.png)
+<div id="table-winter-all"></div>
 
 ## To do by next week
 

@@ -5,6 +5,8 @@ format:
     embed-resources: true
 ---
 
+{{< include _winter_deadlines_tables.qmd >}}
+
 ## SUBJECT
 
 MEDS Capstone Updates - Winter Week X
@@ -31,7 +33,7 @@ Carmen
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
 
-![](/411a_winter/images/411a_deadlines1.png)
+<div id="table-winter-all"></div>
 
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
@@ -95,7 +97,7 @@ Carmen
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
 
-![](/411a_winter/images/411a_deadlines2.png)
+<div id="table-winter-week5-10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -151,7 +153,7 @@ Carmen
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
 
-![](/411a_winter/images/411a_deadlines2.png)
+<div id="table-winter-week5-10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -202,7 +204,7 @@ Carmen
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
 
-![](/411a_winter/images/411a_deadlines2.png)
+<div id="table-winter-week5-10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -260,7 +262,7 @@ Carmen
 **[Capstone guidelines]({{< var capstone-guidelines >}}){style="color: #0066cc;"}**
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
-![](/411a_winter/images/411a_deadlines3.png)
+<div id="table-winter-week6-10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -318,7 +320,7 @@ Carmen
 [Capstone guidelines]({{< var capstone-guidelines >}}){style="color: #0066cc;"}
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
-![](/411a_winter/images/411a_deadlines4.png)
+<div id="table-winter-week7-10"></div>
 
 <span style="font-weight: bold;">Faculty Review Documents </span>
 
@@ -380,7 +382,7 @@ Carmen
 [Capstone guidelines]({{< var capstone-guidelines >}}){style="color: #0066cc;"}
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
-![](/411a_winter/images/411a_deadlines5.png)
+<div id="table-winter-week10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -427,7 +429,7 @@ Carmen
 [Capstone guidelines]({{< var capstone-guidelines >}}){style="color: #0066cc;"}
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
-![](/411a_winter/images/411a_deadlines5.png)
+<div id="table-winter-week10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>
@@ -477,7 +479,7 @@ Carmen
 [Capstone guidelines]({{< var capstone-guidelines >}}){style="color: #0066cc;"}
 
 <span style="font-weight: bold;">Upcoming Major Deadlines </span>
-![](/411a_winter/images/411a_deadlines5.png)
+<div id="table-winter-week10"></div>
 
 ::: {style="border: 2px solid #ff6600; padding: 15px; background-color: #fff5e6; border-radius: 5px;"}
 <span style="font-weight: bold;">Advisor Check-ins</span>

@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 7"
+subtitle: "{{< var winter-w7-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ## Materials
 
@@ -35,7 +38,7 @@ Your team should work on their project outside of their “presentation block”
 
 ## Upcoming capstone deadlines
 
-![](/411a_winter/images/411a_deadlines4.png)
+<div id="table-winter-week7-10"></div>
 
 
 ## To do by next week

@@ -1,5 +1,6 @@
 ---
 title: "Spring Week 1"
+subtitle: "{{< var spring-week1-class-date >}}"
 ---
 
 # ✨ Welcome back! ✨

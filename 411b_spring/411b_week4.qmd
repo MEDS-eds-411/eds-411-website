@@ -1,5 +1,6 @@
 ---
 title: "Spring Week 4"
+subtitle: "{{< var spring-week4-class-date >}}"
 ---
 
 ## Materials

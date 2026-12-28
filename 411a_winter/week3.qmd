@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 3"
+subtitle: "{{< var winter-w3-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ::: {.callout-important icon=false}
 ## 💻🤓 REMINDER: Dive into your data and start coding!
@@ -47,7 +50,7 @@ While writing the DIP, keep actively engaging with your data, running preliminar
 
 ## Upcoming capstone deadlines
 
-![](/411a_winter/images/411a_deadlines2.png)
+<div id="table-winter-week5-10"></div>
 
 ## To do by next week
 

@@ -247,6 +247,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Winter Week 4</h1>
+<p class="subtitle lead">Monday 1/25</p>
 </div>
 
 
@@ -263,6 +264,77 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<!-- =============================================================
+     Winter (411A) capstone deadline tables.
+
+     HOW TO USE:
+     1. Include this file once in a .qmd page inside 411a_winter/
+        (with Quarto's include shortcode).
+     2. Place whichever div(s) you need anywhere on that page:
+           <div id="table-winter-all"></div>
+        Tables without a matching div on the page are simply skipped.
+
+     HOW TO UPDATE DEADLINES:
+     - Dates: edit the deadline variables in _variables.yml.
+     - Rows (text, colour, week, tags): edit WINTER_MASTER below.
+       color can be: white, yellow, blue, green, orange, pink.
+       task can be text or a list ["item 1", "item 2"] for bullets.
+
+     HOW TO ADD A NEW TABLE:
+     Add a matching buildWinterTable() call at the bottom.
+     ============================================================= -->
+<script>
+const COURSE_YEAR = "2027";
+
+const WINTER_MASTER = [
+  {
+    week: 2, date: "Friday 1/15", color: "white",
+    task: "Submit project abstract for posting on the Bren website",
+    note: "", tags: []
+  },
+  {
+    week: 5, date: "Friday 2/5", color: "yellow",
+    task: "Draft Design and Implementation Plan due to EDS 411A instructor and faculty advisor",
+    note: "", tags: ["dip"]
+  },
+  {
+    week: 6, date: "Friday 2/12", color: "white",
+    task: "Feedback from EDS 411A instructor and faculty advisor due back to students",
+    note: "", tags: ["dip"]
+  },
+  {
+    week: 7, date: "Sunday 2/21", color: "white",
+    task: "Share link or file of Faculty Review slides (final version to be shown at the event)",
+    note: "", tags: ["faculty-review"]
+  },
+  {
+    week: 8, date: "Monday 2/22", color: "blue",
+    task: "Capstone Projects Faculty Reviews",
+    note: "", tags: ["faculty-review"]
+  },
+  {
+    week: 10, date: "Friday 3/12", color: "yellow",
+    task: [
+      "Submit final Design and Implementation Plan to the EDS 411A instructor, faculty advisor, client, and MEDS Program Director",
+      "Submit Self/Peer Evaluation to the EDS 411A instructor, faculty advisor, and MEDS Program Director"
+    ],
+    note: "", tags: ["dip"]
+  }
+];
+</script>
+<script src="winter-deadlines.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  buildWinterTable(r => true,          "table-winter-all");
+  buildWinterTable(r => r.week >= 5,   "table-winter-week5-10");
+  buildWinterTable(r => r.week >= 6,   "table-winter-week6-10");
+  buildWinterTable(r => r.week >= 7,   "table-winter-week7-10");
+  buildWinterTable(r => r.week >= 8,   "table-winter-week8-10");
+  buildWinterTable(r => r.week == 10,  "table-winter-week10");
+  buildWinterTable("dip",              "table-winter-dip");
+  buildWinterTable("faculty-review",   "table-winter-faculty-review");
+});
+</script>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -294,7 +366,9 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="upcoming-capstone-deadlines" class="level2">
 <h2 class="anchored" data-anchor-id="upcoming-capstone-deadlines">Upcoming capstone deadlines</h2>
-<p><img src="../411a_winter/images/411a_deadlines2.png" class="img-fluid"></p>
+<div id="table-winter-week5-10">
+
+</div>
 </section>
 <section id="to-do-by-next-week" class="level2">
 <h2 class="anchored" data-anchor-id="to-do-by-next-week">To do by next week</h2>

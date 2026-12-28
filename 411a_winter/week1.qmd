@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 1"
+subtitle: "{{< var winter-w1-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ## Materials
 
@@ -29,7 +32,7 @@ title: "Winter Week 1"
 
 ## Upcoming deadlines
 
-![](/411a_winter/images/411a_deadlines1.png)
+<div id="table-winter-all"></div>
 
 
 ## To do by next week

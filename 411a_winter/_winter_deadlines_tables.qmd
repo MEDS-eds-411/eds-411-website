@@ -1,0 +1,73 @@
+<!-- =============================================================
+     Winter (411A) capstone deadline tables.
+
+     HOW TO USE:
+     1. Include this file once in a .qmd page inside 411a_winter/
+        (with Quarto's include shortcode).
+     2. Place whichever div(s) you need anywhere on that page:
+           <div id="table-winter-all"></div>
+        Tables without a matching div on the page are simply skipped.
+
+     HOW TO UPDATE DEADLINES:
+     - Dates: edit the deadline variables in _variables.yml.
+     - Rows (text, colour, week, tags): edit WINTER_MASTER below.
+       color can be: white, yellow, blue, green, orange, pink.
+       task can be text or a list ["item 1", "item 2"] for bullets.
+
+     HOW TO ADD A NEW TABLE:
+     Add a matching buildWinterTable() call at the bottom.
+     ============================================================= -->
+
+<script>
+const COURSE_YEAR = "{{< var year >}}";
+
+const WINTER_MASTER = [
+  {
+    week: 2, date: "{{< var website-project-abstract-deadline >}}", color: "white",
+    task: "Submit project abstract for posting on the Bren website",
+    note: "", tags: []
+  },
+  {
+    week: 5, date: "{{< var dip-draft-deadline >}}", color: "yellow",
+    task: "Draft Design and Implementation Plan due to EDS 411A instructor and faculty advisor",
+    note: "", tags: ["dip"]
+  },
+  {
+    week: 6, date: "{{< var feedback-on-dip-draft-deadline >}}", color: "white",
+    task: "Feedback from EDS 411A instructor and faculty advisor due back to students",
+    note: "", tags: ["dip"]
+  },
+  {
+    week: 7, date: "{{< var faculty-reviews-slides-deadline >}}", color: "white",
+    task: "Share link or file of Faculty Review slides (final version to be shown at the event)",
+    note: "", tags: ["faculty-review"]
+  },
+  {
+    week: 8, date: "{{< var faculty-reviews-date >}}", color: "blue",
+    task: "Capstone Projects Faculty Reviews",
+    note: "", tags: ["faculty-review"]
+  },
+  {
+    week: 10, date: "{{< var winter-deliverables-final-date >}}", color: "yellow",
+    task: [
+      "Submit final Design and Implementation Plan to the EDS 411A instructor, faculty advisor, client, and MEDS Program Director",
+      "Submit Self/Peer Evaluation to the EDS 411A instructor, faculty advisor, and MEDS Program Director"
+    ],
+    note: "", tags: ["dip"]
+  }
+];
+</script>
+<script src="winter-deadlines.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  buildWinterTable(r => true,          "table-winter-all");
+  buildWinterTable(r => r.week >= 5,   "table-winter-week5-10");
+  buildWinterTable(r => r.week >= 6,   "table-winter-week6-10");
+  buildWinterTable(r => r.week >= 7,   "table-winter-week7-10");
+  buildWinterTable(r => r.week >= 8,   "table-winter-week8-10");
+  buildWinterTable(r => r.week == 10,  "table-winter-week10");
+  buildWinterTable("dip",              "table-winter-dip");
+  buildWinterTable("faculty-review",   "table-winter-faculty-review");
+});
+</script>

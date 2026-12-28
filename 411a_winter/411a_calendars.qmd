@@ -2,26 +2,28 @@
 title: "Activities & Deadlines"
 ---
 
+{{< include _winter_deadlines_tables.qmd >}}
+
 ## 📝 Course Activities
-![](/411a_winter/images/highlights_explanation.png)
-![](/411a_winter/images/course_activities.png)
+
+{{< include _411a_weekly_activities.qmd >}}
 
 <br>
 
 ## 🗺️ Roadmap to DIP Draft Submission
 
 | DIP section      | Covered in class on | 1st draft due on |
-| ---------------- | ------------------- | ---------------- | 
-| Title Page               |  -          | Week 5 - Feb 6 ^1^  | 
-| Project Summary          | Week 1      | Week 2 - Feb 16 | 
-| Objectives               | Week 2      | Week 3 - Jan 19 | 
-| Deliverables             | Week 2      | Week 3 - Jan 19 | 
-| Solution Design          | Week 3      | Week 4 - Jan 26 |
-| Data Management Plan     | Week 4      | Week 5 - Feb 6  |
-| Timeline and Milestones  | Week 3      | Week 4 - Jan 26 |
-| Team Management Plan     | Week 2      | Week 3 - Jan 19 |
-| Budget and Budget Justification | - | Week 5 - Feb 6 ^2^ | 
-| References | - | Week 5 - Feb 6 | 
+| ---------------- | ------------------- | ---------------- |
+| Title Page               |  -          | Week 5 - {{< var dip-draft-deadline >}} ^1^ |
+| Project Summary          | Week 1      | Week 2 - {{< var website-project-abstract-deadline >}} |
+| Objectives               | Week 2      | Week 3 - {{< var winter-w3-class-date >}} |
+| Deliverables             | Week 2      | Week 3 - {{< var winter-w3-class-date >}} |
+| Solution Design          | Week 3      | Week 4 - {{< var winter-w4-class-date >}} |
+| Data Management Plan     | Week 4      | Week 5 - {{< var dip-draft-deadline >}} |
+| Timeline and Milestones  | Week 3      | Week 4 - {{< var winter-w4-class-date >}} |
+| Team Management Plan     | Week 2      | Week 3 - {{< var winter-w3-class-date >}} |
+| Budget and Budget Justification | - | Week 5 - {{< var dip-draft-deadline >}} ^2^ |
+| References | - | Week 5 - {{< var dip-draft-deadline >}} |
 
 
 1. Use the template in the Capstone Guidelines.
@@ -32,4 +34,4 @@ title: "Activities & Deadlines"
 
 ## ⏰️ Winter Capstone Deadlines
 
-![](/411a_winter/images/411a_deadlines1.png)
+<div id="table-winter-all"></div>

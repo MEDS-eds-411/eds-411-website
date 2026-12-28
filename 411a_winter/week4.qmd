@@ -1,6 +1,9 @@
 ---
 title: "Winter Week 4"
+subtitle: "{{< var winter-w4-class-date >}}"
 ---
+
+{{< include _winter_deadlines_tables.qmd >}}
 
 ::: {.callout-note icon=false}
 ## REMINDER: Try to attend some of the MESM Group Projects Faculty Reviews
@@ -35,7 +38,7 @@ This {{< var mesm-reviews-date >}}. Check the [schedule here]({{< var mesm-revie
 
 ## Upcoming capstone deadlines
 
-![](/411a_winter/images/411a_deadlines2.png)
+<div id="table-winter-week5-10"></div>
 
 
 ## To do by next week
