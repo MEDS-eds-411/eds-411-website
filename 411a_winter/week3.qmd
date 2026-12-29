@@ -48,6 +48,8 @@ While writing the DIP, keep actively engaging with your data, running preliminar
 
 * BREAK at 2:30
 
+3:20 - 3:30: Team reflections
+
 ## Upcoming capstone deadlines
 
 <div id="table-winter-week5-10"></div>
@@ -84,7 +86,7 @@ There might be details, questions, or even gaps about how you’ll create your  
 
 Review the class slides about the [DIP Timeline and milestones]({{< var dip-timeline-and-milestones >}}).
 
-Include a Gantt Chart to visualize represent your project’s timeline. Some [Gantt chart resources]({{< var gantt-chart-resources >}}) from Dr. Casey O’Hara. You can also make a nice looking one in Google sheets.
+Include a Gantt Chart to visualize your project’s timeline. Some [Gantt chart resources]({{< var gantt-chart-resources >}}) from Dr. Casey O’Hara. You can also make a nice looking one in Google sheets.
 
 Timeline should include client’s and academic deliverables, and appropriate intermediate deliverables leading to the project’s completion
 
@@ -131,7 +133,7 @@ Focus on:
 
 <br>
 
-### 🧼 4. Add summary to GitHub organization, delete demo repos, and make all members public
+### 🧼 4. Add project abstract to GitHub organization, delete demo repos, and make all members public
 
 **Due when?** By next class {{< var winter-w4-class-date >}}.
 
@@ -140,7 +142,7 @@ Focus on:
 <details>
 <summary>**Instructions**</summary>
 
-Update your GitHub organization’s landing page to include the project summary you submitted on week 2. Delete all the repositories, issues, and projects from this week's demo sessions. Make all members in your organization public members, so people can see your GitHub profiles when they visit your org.
+Update your GitHub organization’s landing page to include the project abstract you submitted on week 2. Delete all the repositories, issues, and projects from this week's demo sessions. Make all members in your organization public members, so people can see your GitHub profiles when they visit your org.
 
 As you create repositories and work in your organization, follow the [Checklist for MEDS Capstone  Projects Organizations and Repositories]({{< var organization-repository-checklist >}}).
 

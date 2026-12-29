@@ -28,15 +28,16 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <li>Overview: capstone project and Design and Implementation Plan (DIP)</li>
 <li>Workshop: Client relations workshop - Amanda Asquith-Caya</li>
 <li><span class="hl-inclass">Hands-on: Communication roles</span></li>
-<li>Overview: DIP Project Summary</li>
+<li>Overview: DIP Project Abstract</li>
 </ul></td>
 <td><ul>
 <li>Project implementation</li>
 <li>Have first meeting with client and advisor</li>
 <li>Read Capstone Guidelines, sample DIPs, and "Ten simple rules…" paper</li>
-<li>Draft project summary for Bren website</li>
+<li>Draft project abstract for Bren website</li>
 <li><strong>Due by next class:</strong><ul>
 <li><span class="hl-draft">Flash talk: project overview &amp; exploratory data visualization</span></li>
+<li><span class="hl-draft">Create project GitHub organization and submit URL</span></li>
 </ul></li>
 </ul></td>
 </tr>
@@ -46,18 +47,20 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <td><ul>
 <li>Presentation: computing resources - Kat Le, Bren Technical Applications Manager</li>
 <li><span class="hl-inclass">Flash talks: project overview &amp; exploratory data visualization</span></li>
-<li>Overview: DIP summary, objectives, and deliverables</li>
+<li>Overview: DIP project abstract, objectives, and deliverables</li>
+<li>Hands-on: GitHub issues</li>
 <li>Independent group work</li>
 <li><span class="hl-inclass">Team reflection</span></li>
 </ul></td>
 <td><ul>
 <li>Project implementation</li>
-<li>Work on DIP and incorporate feedback</li>
 <li><strong>Due by next class:</strong><ul>
-<li><span class="hl-draft">Draft of DIP summary, objectives, and deliverables sections</span></li>
-<li><span class="hl-draft">Project summary for Bren website (must be approved by advisor)</span></li>
-<li><span class="hl-draft">Create project GitHub organization and submit URL</span></li>
+<li><span class="hl-draft">Draft of DIP project abstract, objectives, and deliverables sections</span></li>
 <li><span class="hl-draft">Final draft of Team Management Plan (TMP)</span></li>
+<li><span class="hl-draft">RDS questionnaire for Data Management Plan meeting</span></li>
+</ul></li>
+<li><strong>Due by {{< var website-project-abstract-deadline >}}:</strong><ul>
+<li><span class="hl-draft">Project abstract for Bren website (must be approved by advisor)</span></li>
 </ul></li>
 </ul></td>
 </tr>
@@ -103,7 +106,8 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <td><ul>
 <li><span class="hl-inclass">Workshop: Public speaking strategies + Giving feedback - Alex Phillips</span></li>
 <li><span class="hl-inclass">Overview &amp; Hands-on: Testing</span></li>
-<li>Overview: Faculty review logistics - Sam Shanny-Csik, MEDS Capstone Coordinator</li>
+<li>Overview: Faculty review logistics - Jamie Montgomery, MEDS Program Director</li>
+<li><span class="hl-inclass">Team reflection</span></li>
 </ul>
 <strong>DIP drafts due {{< var dip-draft-deadline >}}</strong></td>
 <td><ul>
@@ -142,6 +146,9 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <li>Project implementation</li>
 <li>Work on DIP and incorporate feedback</li>
 <li>Finalize faculty review presentation</li>
+<li><strong>Due by {{< var faculty-reviews-slides-deadline >}}:</strong><ul>
+<li>Share link or file of Faculty Review slides (final version to be shown at the event)</li>
+</ul></li>
 </ul></td>
 </tr>
 
@@ -158,6 +165,7 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <tr>
 <td><strong>Week 9</strong><br>{{< var winter-w9-class-date >}}<br>{{< var winter-class-time >}}</td>
 <td><ul>
+<li>Workshop: Moving through "the groan zone"</li>
 <li>Independent group work</li>
 <li><span class="hl-inclass">Team reflection</span></li>
 </ul></td>
@@ -182,8 +190,8 @@ The non-highlighted activities will not be checked and are a subset of what stud
 <li>Finalize DIP</li>
 <li>Create plan for next quarter</li>
 <li><strong>Due by {{< var winter-deliverables-final-date >}}:</strong><ul>
-<li><span class="hl-final">Submit final Design and Implementation Plan to the EDS 411A instructor, faculty advisor, client, and Capstone Project (CP) Coordinator</span></li>
-<li><span class="hl-final">Submit Self/Peer Evaluation to the EDS 411A instructor, faculty advisor, and CP Coordinator</span></li>
+<li><span class="hl-final">Submit final Design and Implementation Plan to the EDS 411A instructor, faculty advisor, client, and MEDS Program Director</span></li>
+<li><span class="hl-final">Submit Self/Peer Evaluation to the EDS 411A instructor, faculty advisor, and MEDS Program Director</span></li>
 </ul></li>
 </ul></td>
 </tr>

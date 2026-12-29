@@ -39,14 +39,14 @@ subtitle: "{{< var winter-w9-class-date >}}"
 
 **Due when?** Submit by next class {{< var winter-w10-class-date >}}.
 
-**How to submit:** Upload the two documents **as PDFs** to [this Box folder]({{< var reflection-2-box-folder-411A >}}). Make sure you use the following file name:
+**How to submit:** Upload the document **as a PDF** to [this Box folder]({{< var reflection-2-box-folder-411A >}}). Make sure you use the following file name:
 
 `Firstname_Lastname_411A_CapstoneReflection2.pdf`
 
 <details>
 <summary>**Instructions**</summary>
 
-Please complete your the following document:
+Please complete the following document:
 
 - [[TEMPLATE] Personal Reflection 2 – 411A]({{< var personal-reflection-2-411A >}})
 

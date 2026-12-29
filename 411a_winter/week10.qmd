@@ -9,7 +9,7 @@ subtitle: "{{< var winter-w10-class-date >}}"
 
 📕  [Class slides]({{< var winter-week10-class-slides >}})
 
-🗂️ [GiHub Organizations List]({{< var github-organizations-urls-spreadsheet  >}})
+🗂️ [GitHub Organizations List]({{< var github-organizations-urls-spreadsheet  >}})
 
 🌱 [UCSB course survey](https://ucsb.bluera.com/ucsb)
 
@@ -57,7 +57,7 @@ subtitle: "{{< var winter-w10-class-date >}}"
 - Finalize any updates for the DIP. This final version must include any changes you have made based on feedback from faculty reviews. 
 - When you email your DIP to your faculty advisor and client: be professional and thank them for their involvement.
 
-</summary>
+</details>
 
 <br>
 
@@ -78,7 +78,7 @@ Please complete the following document: [[TEMPLATE] Peer and Self Evaluation - 4
 
 This is an individual assignment and is required to pass the 411A course. Each person is responsible for submitting their own reflection and submitting it to the Box folder.
 
-</summary>
+</details>
 
 
 <br>

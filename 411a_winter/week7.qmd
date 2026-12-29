@@ -45,7 +45,7 @@ Your team should work on their project outside of their “presentation block”
 
 
 ::: {.callout-warning appearance="minimal"}
-# 📩 Strongly encouraged: Send your DIP draft to reviewrs!
+# 📩 Strongly encouraged: Send your DIP draft to reviewers!
 
 Send your **complete, updated, and revised**  DIP draft **as a PDF** by this Thursday to your faculty reviewers. Giving your reviewers the opportunity to read your DIP can greatly improve the quality of the questions and feedback you get during the review.
 :::
@@ -56,7 +56,7 @@ Send your **complete, updated, and revised**  DIP draft **as a PDF** by this Thu
 
 **Due when?** {{< var faculty-reviews-slides-deadline >}} at midnight.
 
-**How to submit:** Add your slides to the [*Faculty Reviews Presentations - Final Slides* shared folder]({{< var faculty-reviews-final-shared-folder >}}) it in the folder corresponding to the room you will present in.
+**How to submit:** Add your slides to the [*Faculty Reviews Presentations - Final Slides* shared folder]({{< var faculty-reviews-final-shared-folder >}}) in the folder corresponding to the room you will present in.
 
 <br>
 
@@ -76,7 +76,7 @@ Send your **complete, updated, and revised**  DIP draft **as a PDF** by this Thu
 <br>
 
 
-### 2. 📝 Keep working on updating your DIP
+### 3. 📝 Keep working on updating your DIP
 
 - Add details about your project your team has gathered while preparing for faculty reviews
 - Got a cool diagram that succinctly describes your process or model? Add it to your DIP!

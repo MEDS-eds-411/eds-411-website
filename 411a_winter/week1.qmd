@@ -9,7 +9,7 @@ subtitle: "{{< var winter-w1-class-date >}}"
 
 📕 [Class slides]({{< var winter-week1-class-slides >}})
 
-📘 [Client Relations Presentation]({{< var client-relations-presentation >}})  - Miya Scheble, MEDS Career Development Program Manager
+📘 [Client Relations Presentation]({{< var client-relations-presentation >}})  - Amanda Asquith-Caya
 
 📖 [Syllabus]({{< var winter-syllabus >}})
 
@@ -19,13 +19,13 @@ subtitle: "{{< var winter-w1-class-date >}}"
 
 12:30 - 1:30 : Overview of EDS 411A, Capstone Project, and DIP
 
-1:30 - 2:00: Client relations presentation, Miya Scheble - Bren Career Team
+1:30 - 2:00: Client relations presentation - Amanda Asquith-Caya
 
 2:00 - 2:10: BREAK
 
 2:10 - 3:00: Communication roles activity
 
-3:00 - 3:15: Capstone project summary
+3:00 - 3:15: Capstone project abstract
 
 3:15 - 3:30: Group work
 
@@ -98,7 +98,27 @@ Focus on:
 
 <br>
 
-### 📄 3. Read sample DIPs and Capstone resources and bring in questions
+### 🏛️ 3. Create your project's GitHub organization
+
+**Due when?** By next class {{< var winter-w2-class-date >}}.
+
+**How to submit:** Add your GitHub organization's URL to [this spreadsheet]({{< var github-organizations-urls-spreadsheet >}}).
+
+<details>
+<summary>**Instructions**</summary>
+
+This is an asynchronous activity:
+
+1. Watch the [GitHub organizations video]({{< var github-organizations-video >}}).
+2. Create a GitHub organization for your capstone project and add all team members.
+3. Follow the [Checklist for MEDS Capstone Projects Organizations and Repositories]({{< var organization-repository-checklist >}}) as you set it up.
+4. Add the URL to your organization to [this spreadsheet]({{< var github-organizations-urls-spreadsheet >}}).
+
+</details>
+
+<br>
+
+### 📄 4. Read sample DIPs and Capstone resources and bring in questions
 
 **Due when?** By next class. 
 
@@ -122,10 +142,10 @@ The “Ten simple rules…” paper will give you a good background for your tea
 
 <br>
 
-### 📥 4. Prepare summary paragraph for Bren website
+### 📥 5. Prepare project abstract for Bren website
 
 **Due when?** Submit by 5pm on {{< var website-project-abstract-deadline >}}.
 
-**How to submit:**  add to [Capstone Summaries]({{< var capstone-summaries-doc >}}). <u> Your advisor must review your summary before submitting it. </u>
+**How to submit:**  add to [Capstone Project Abstracts]({{< var capstone-summaries-doc >}}). <u> Your advisor must review your project abstract before submitting it. </u>
 
-See class slides for details about how to prepare your summary. 
+See class slides for details about how to prepare your project abstract. 

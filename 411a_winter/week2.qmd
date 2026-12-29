@@ -28,7 +28,7 @@ subtitle: "{{< var winter-w2-class-date >}}"
 
 1:40 - 1:50: BREAK
 
-1:50 - 2:20 : GitHub organizations
+1:50 - 2:20 : GitHub issues
 
 2:20 - 2:35 DIP project statement and objectives
 
@@ -42,13 +42,13 @@ subtitle: "{{< var winter-w2-class-date >}}"
 
 ## To do by next week
 
-### 📥 1. Prepare summary paragraph for Bren website
+### 📥 1. Prepare project abstract for Bren website
 
 **Due when?** Submit by {{< var website-project-abstract-deadline >}}.
 
-**How to submit:**  Add to [Capstone Summaries]({{< var capstone-summaries-doc >}}). <u> Your advisor must review your summary before submitting it. </u>
+**How to submit:**  Add to [Capstone Project Abstracts]({{< var capstone-summaries-doc >}}). <u> Your advisor must review your project abstract before submitting it. </u>
 
-See [week 1 class slides]({{< var winter-week1-class-slides >}}) for details about how to prepare your summary. 
+See [week 1 class slides]({{< var winter-week1-class-slides >}}) for details about how to prepare your project abstract. 
 
 <br>
 
@@ -69,7 +69,7 @@ Consider the following resources when writing the Team Management Plan:
 - MEDS Capstone Project Guidelines
 - Team’s project roles and responsibilities
 - [Ten simple rules to cultivate belonging in collaborative data science research teams]({{< var ten-simple-rules-paper >}})
-- Communication roles activity form last week
+- Communication roles activity from last week
 - [Dr. Allison Horst’s Code of Conduct](https://allisonhorst.github.io/EDS_212_essential-math/code_of_conduct.html)
 
 Additionally, check your “Expectations between students and advisor” section in Team Management Plan with your advisor. You can add this as a discussion item to the agenda for your next meeting with your advisor or email them asking for their feedback. If you are not sure how to bring this up try something like: 
@@ -82,7 +82,7 @@ If you have already checked these expectations with your advisor, great! You’r
 
 <br>
 
-### 📝 3. Draft summary, objectives, and deliverables DIP sections
+### 📝 3. Draft project abstract, objectives, and deliverables DIP sections
 
 **Due when?** Submit by next class {{< var winter-w3-class-date >}}.
 
@@ -93,11 +93,11 @@ If you have already checked these expectations with your advisor, great! You’r
 
 Draft the following sections of the DIP (they should be short!):
 
-- Summary
+- Project abstract
 - Objectives 
 - Deliverables
 
-You can see more details about how to structure these sections on [ths week's class slides]({{< var winter-week2-class-slides >}}) and the [Capstone Guidelines]({{< var capstone-guidelines >}}).
+You can see more details about how to structure these sections on [this week's class slides]({{< var winter-week2-class-slides >}}) and the [Capstone Guidelines]({{< var capstone-guidelines >}}).
 
 Remember: 
 
